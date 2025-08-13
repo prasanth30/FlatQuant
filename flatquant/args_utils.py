@@ -5,31 +5,33 @@ import logging
 from termcolor import colored
 import pprint
 
-
-supported_models = [
-            './modelzoo/llama-2/llama-2-7b',
-            './modelzoo/llama-2/llama-2-13b',
-            './modelzoo/llama-2/llama-2-70b',
-            './modelzoo/llama-3/llama-3-8b',
-            './modelzoo/llama-3/llama-3-70b',
-            './modelzoo/llama-3.1/llama-3.1-8b',
-            './modelzoo/llama-3.1/llama-3.1-70b',
-            './modelzoo/llama-3.1-instruct/llama-3.1-instruct-8b',
-            './modelzoo/qwen-2.5-instruct/qwen-2.5-instruct-7b',
-            './modelzoo/qwen-2.5-instruct/qwen-2.5-instruct-32b',
-            ]
+# new one:
 # supported_models = [
-#             'meta-llama/Llama-2-7b-hf',
-#             'meta-llama/Llama-2-13b-hf',
-#             'meta-llama/Llama-2-70b-hf',
-#             'meta-llama/Meta-Llama-3-8B',
-#             'meta-llama/Meta-Llama-3-70B',
-#             'meta-llama/Llama-3.1-8B', 
-#             'meta-llama/Llama-3.1-70B', 
-#             'meta-llama/Llama-3.1-8B-Instruct', 
-#             'Qwen/Qwen2.5-32B-Instruct', 
-#             'Qwen/Qwen2.5-7B-Instruct', 
+#             './modelzoo/llama-2/llama-2-7b',
+#             './modelzoo/llama-2/llama-2-13b',
+#             './modelzoo/llama-2/llama-2-70b',
+#             './modelzoo/llama-3/llama-3-8b',
+#             './modelzoo/llama-3/llama-3-70b',
+#             './modelzoo/llama-3.1/llama-3.1-8b',
+#             './modelzoo/llama-3.1/llama-3.1-70b',
+#             './modelzoo/llama-3.1-instruct/llama-3.1-instruct-8b',
+#             './modelzoo/qwen-2.5-instruct/qwen-2.5-instruct-7b',
+#             './modelzoo/qwen-2.5-instruct/qwen-2.5-instruct-32b',
 #             ]
+
+# old one:
+supported_models = [
+            'meta-llama/Llama-2-7b-hf',
+            'meta-llama/Llama-2-13b-hf',
+            'meta-llama/Llama-2-70b-hf',
+            'meta-llama/Meta-Llama-3-8B',
+            'meta-llama/Meta-Llama-3-70B',
+            'meta-llama/Llama-3.1-8B', 
+            'meta-llama/Llama-3.1-70B', 
+            'meta-llama/Llama-3.1-8B-Instruct', 
+            'Qwen/Qwen2.5-32B-Instruct', 
+            'Qwen/Qwen2.5-7B-Instruct', 
+            ]
 supported_datasets = ['wikitext2', 'c4', 'pile']
 
 
@@ -38,7 +40,7 @@ def parser_gen():
 
     # General Arguments
     parser.add_argument('--model', type=str, default='meta-llama/Llama-2-7b-hf',
-                        help='Model to load.', choices=supported_models)
+                        help='Model to load.')
     parser.add_argument('--seed', type=int, default=0, help='Random seed for HuggingFace and PyTorch.')
     parser.add_argument('--hf_token', type=str, default=None, help='HuggingFace token for model access.')
 
@@ -154,7 +156,9 @@ def parser_gen():
     args.cache_dir = os.path.join(args.output_dir, ".cache")
     os.makedirs(args.cache_dir, exist_ok=True)
     # output path
-    args.model_name = args.model.split("/")[-1]
+    # args.model_name = args.model.split("/")[-1]
+    args.model_name = os.path.basename(args.model.rstrip('/'))
+
     args.exp_dir = os.path.join(args.output_dir, args.model_name, f"w{args.w_bits}a{args.a_bits}", args.exp_name)
     os.makedirs(args.exp_dir, exist_ok=True)
     

@@ -1,0 +1,611 @@
+[2025-08-13 05:13:47 root] (args_utils.py 166): INFO Arguments: 
+[2025-08-13 05:13:47 root] (args_utils.py 167): INFO {'a_asym': False,
+ 'a_bits': 4,
+ 'a_groupsize': -1,
+ 'act_order': False,
+ 'add_diag': True,
+ 'cache_dir': './outputs/.cache',
+ 'cali_bsz': 4,
+ 'cali_dataset': 'wikitext2',
+ 'cali_trans': True,
+ 'deactive_amp': False,
+ 'diag_alpha': 0.3,
+ 'diag_init': 'sq_style',
+ 'direct_inv': False,
+ 'distribute_model': False,
+ 'epochs': 15,
+ 'exp_dir': './outputs/Llama-2-7b-hf/w4a4/exp',
+ 'exp_name': 'exp',
+ 'flat_lr': 0.005,
+ 'gptq': False,
+ 'gptq_mse': False,
+ 'hf_token': None,
+ 'k_asym': True,
+ 'k_bits': 4,
+ 'k_groupsize': 128,
+ 'lac': True,
+ 'lm_eval': True,
+ 'lm_eval_batch_size': 16,
+ 'lwc': True,
+ 'matrix_path': None,
+ 'model': 'meta-llama/Llama-2-7b-hf',
+ 'model_name': 'Llama-2-7b-hf',
+ 'nsamples': 128,
+ 'output_dir': './outputs',
+ 'percdamp': 0.01,
+ 'q_asym': False,
+ 'q_bits': 16,
+ 'q_groupsize': -1,
+ 'quantize': True,
+ 'reload_matrix': False,
+ 'resume': False,
+ 'save_matrix': True,
+ 'seed': 0,
+ 'separate_vtrans': False,
+ 'tasks': ['piqa',
+           'hellaswag',
+           'arc_easy',
+           'arc_challenge',
+           'winogrande',
+           'lambada_openai'],
+ 'v_asym': True,
+ 'v_bits': 4,
+ 'v_groupsize': 128,
+ 'w_asym': False,
+ 'w_bits': 4,
+ 'w_groupsize': -1,
+ 'warmup': False}
+[2025-08-13 05:13:47 root] (args_utils.py 168): INFO ------------------------------------------------------------
+[2025-08-13 05:13:47 root] (model_utils.py 25): INFO ---> Loading meta-llama/Llama-2-7b-hf Model with seq_len: 2048
+[2025-08-13 05:14:20 root] (main.py 26): INFO Finished loading training data.
+[2025-08-13 05:14:24 root] (main.py 30): INFO Finished applying FlatQuant to model.
+[2025-08-13 05:14:24 root] (train_utils.py 90): INFO ========= Layer 0 =========
+[2025-08-13 05:14:40 root] (train_utils.py 153): INFO layer 0 lwc lac iter 0, lr 0.00494542  time 8.477444s, mse: 0.00058347
+[2025-08-13 05:14:48 root] (train_utils.py 153): INFO layer 0 lwc lac iter 1, lr 0.00478408  time 8.164453s, mse: 0.00018763
+[2025-08-13 05:14:56 root] (train_utils.py 153): INFO layer 0 lwc lac iter 2, lr 0.00452302  time 8.139531s, mse: 0.00009641
+[2025-08-13 05:15:04 root] (train_utils.py 153): INFO layer 0 lwc lac iter 3, lr 0.00417365  time 8.141342s, mse: 0.00007213
+[2025-08-13 05:15:12 root] (train_utils.py 153): INFO layer 0 lwc lac iter 4, lr 0.00375125  time 8.131055s, mse: 0.00006491
+[2025-08-13 05:15:21 root] (train_utils.py 153): INFO layer 0 lwc lac iter 5, lr 0.00327427  time 8.138304s, mse: 0.00006112
+[2025-08-13 05:15:29 root] (train_utils.py 153): INFO layer 0 lwc lac iter 6, lr 0.00276356  time 8.205206s, mse: 0.00005849
+[2025-08-13 05:15:37 root] (train_utils.py 153): INFO layer 0 lwc lac iter 7, lr 0.00224144  time 8.137078s, mse: 0.00005744
+[2025-08-13 05:15:45 root] (train_utils.py 153): INFO layer 0 lwc lac iter 8, lr 0.00173073  time 8.128362s, mse: 0.00005595
+[2025-08-13 05:15:53 root] (train_utils.py 153): INFO layer 0 lwc lac iter 9, lr 0.00125375  time 8.131173s, mse: 0.00005482
+[2025-08-13 05:16:01 root] (train_utils.py 153): INFO layer 0 lwc lac iter 10, lr 0.00083135  time 8.116133s, mse: 0.00005456
+[2025-08-13 05:16:09 root] (train_utils.py 153): INFO layer 0 lwc lac iter 11, lr 0.00048198  time 8.151131s, mse: 0.00005417
+[2025-08-13 05:16:18 root] (train_utils.py 153): INFO layer 0 lwc lac iter 12, lr 0.00022092  time 8.125377s, mse: 0.00005289
+[2025-08-13 05:16:26 root] (train_utils.py 153): INFO layer 0 lwc lac iter 13, lr 0.00005958  time 8.111786s, mse: 0.00005257
+[2025-08-13 05:16:34 root] (train_utils.py 153): INFO layer 0 lwc lac iter 14, lr 0.00000500  time 8.121142s, mse: 0.00005247
+[2025-08-13 05:16:34 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:16:34 root] (train_utils.py 90): INFO ========= Layer 1 =========
+[2025-08-13 05:16:49 root] (train_utils.py 153): INFO layer 1 lwc lac iter 0, lr 0.00494542  time 9.028515s, mse: 0.28474405
+[2025-08-13 05:16:57 root] (train_utils.py 153): INFO layer 1 lwc lac iter 1, lr 0.00478408  time 8.157972s, mse: 0.02242079
+[2025-08-13 05:17:06 root] (train_utils.py 153): INFO layer 1 lwc lac iter 2, lr 0.00452302  time 8.124297s, mse: 0.01962288
+[2025-08-13 05:17:14 root] (train_utils.py 153): INFO layer 1 lwc lac iter 3, lr 0.00417365  time 8.149647s, mse: 0.01930676
+[2025-08-13 05:17:22 root] (train_utils.py 153): INFO layer 1 lwc lac iter 4, lr 0.00375125  time 8.126003s, mse: 0.02300493
+[2025-08-13 05:17:30 root] (train_utils.py 153): INFO layer 1 lwc lac iter 5, lr 0.00327427  time 8.114623s, mse: 0.03807408
+[2025-08-13 05:17:38 root] (train_utils.py 153): INFO layer 1 lwc lac iter 6, lr 0.00276356  time 8.116810s, mse: 0.02478557
+[2025-08-13 05:17:46 root] (train_utils.py 153): INFO layer 1 lwc lac iter 7, lr 0.00224144  time 8.184498s, mse: 0.01738085
+[2025-08-13 05:17:54 root] (train_utils.py 153): INFO layer 1 lwc lac iter 8, lr 0.00173073  time 8.134551s, mse: 0.02788276
+[2025-08-13 05:18:03 root] (train_utils.py 153): INFO layer 1 lwc lac iter 9, lr 0.00125375  time 8.120180s, mse: 0.01396776
+[2025-08-13 05:18:11 root] (train_utils.py 153): INFO layer 1 lwc lac iter 10, lr 0.00083135  time 8.119098s, mse: 0.03289170
+[2025-08-13 05:18:19 root] (train_utils.py 153): INFO layer 1 lwc lac iter 11, lr 0.00048198  time 8.124503s, mse: 0.01803880
+[2025-08-13 05:18:27 root] (train_utils.py 153): INFO layer 1 lwc lac iter 12, lr 0.00022092  time 8.126713s, mse: 0.01936536
+[2025-08-13 05:18:35 root] (train_utils.py 153): INFO layer 1 lwc lac iter 13, lr 0.00005958  time 8.114109s, mse: 0.01729352
+[2025-08-13 05:18:43 root] (train_utils.py 153): INFO layer 1 lwc lac iter 14, lr 0.00000500  time 8.119936s, mse: 0.01162890
+[2025-08-13 05:18:43 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:18:43 root] (train_utils.py 90): INFO ========= Layer 2 =========
+[2025-08-13 05:18:59 root] (train_utils.py 153): INFO layer 2 lwc lac iter 0, lr 0.00494542  time 9.038276s, mse: 0.00632666
+[2025-08-13 05:19:07 root] (train_utils.py 153): INFO layer 2 lwc lac iter 1, lr 0.00478408  time 8.117816s, mse: 0.00277584
+[2025-08-13 05:19:15 root] (train_utils.py 153): INFO layer 2 lwc lac iter 2, lr 0.00452302  time 8.114601s, mse: 0.00199499
+[2025-08-13 05:19:23 root] (train_utils.py 153): INFO layer 2 lwc lac iter 3, lr 0.00417365  time 8.113473s, mse: 0.00180450
+[2025-08-13 05:19:31 root] (train_utils.py 153): INFO layer 2 lwc lac iter 4, lr 0.00375125  time 8.143867s, mse: 0.00172565
+[2025-08-13 05:19:39 root] (train_utils.py 153): INFO layer 2 lwc lac iter 5, lr 0.00327427  time 8.141190s, mse: 0.00168065
+[2025-08-13 05:19:48 root] (train_utils.py 153): INFO layer 2 lwc lac iter 6, lr 0.00276356  time 8.115883s, mse: 0.00165653
+[2025-08-13 05:19:56 root] (train_utils.py 153): INFO layer 2 lwc lac iter 7, lr 0.00224144  time 8.162536s, mse: 0.00163464
+[2025-08-13 05:20:04 root] (train_utils.py 153): INFO layer 2 lwc lac iter 8, lr 0.00173073  time 8.113299s, mse: 0.00162007
+[2025-08-13 05:20:12 root] (train_utils.py 153): INFO layer 2 lwc lac iter 9, lr 0.00125375  time 8.133647s, mse: 0.00160547
+[2025-08-13 05:20:20 root] (train_utils.py 153): INFO layer 2 lwc lac iter 10, lr 0.00083135  time 8.124311s, mse: 0.00159759
+[2025-08-13 05:20:28 root] (train_utils.py 153): INFO layer 2 lwc lac iter 11, lr 0.00048198  time 8.148100s, mse: 0.00158902
+[2025-08-13 05:20:36 root] (train_utils.py 153): INFO layer 2 lwc lac iter 12, lr 0.00022092  time 8.132189s, mse: 0.00158326
+[2025-08-13 05:20:45 root] (train_utils.py 153): INFO layer 2 lwc lac iter 13, lr 0.00005958  time 8.144094s, mse: 0.00157965
+[2025-08-13 05:20:53 root] (train_utils.py 153): INFO layer 2 lwc lac iter 14, lr 0.00000500  time 8.114818s, mse: 0.00157555
+[2025-08-13 05:20:53 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:20:53 root] (train_utils.py 90): INFO ========= Layer 3 =========
+[2025-08-13 05:21:08 root] (train_utils.py 153): INFO layer 3 lwc lac iter 0, lr 0.00494542  time 9.061871s, mse: 0.00937229
+[2025-08-13 05:21:16 root] (train_utils.py 153): INFO layer 3 lwc lac iter 1, lr 0.00478408  time 8.129645s, mse: 0.00464778
+[2025-08-13 05:21:25 root] (train_utils.py 153): INFO layer 3 lwc lac iter 2, lr 0.00452302  time 8.129832s, mse: 0.00341708
+[2025-08-13 05:21:33 root] (train_utils.py 153): INFO layer 3 lwc lac iter 3, lr 0.00417365  time 8.143272s, mse: 0.00318146
+[2025-08-13 05:21:41 root] (train_utils.py 153): INFO layer 3 lwc lac iter 4, lr 0.00375125  time 8.129614s, mse: 0.00309803
+[2025-08-13 05:21:49 root] (train_utils.py 153): INFO layer 3 lwc lac iter 5, lr 0.00327427  time 8.136179s, mse: 0.00305246
+[2025-08-13 05:21:57 root] (train_utils.py 153): INFO layer 3 lwc lac iter 6, lr 0.00276356  time 8.138671s, mse: 0.00302991
+[2025-08-13 05:22:05 root] (train_utils.py 153): INFO layer 3 lwc lac iter 7, lr 0.00224144  time 8.118744s, mse: 0.00299619
+[2025-08-13 05:22:13 root] (train_utils.py 153): INFO layer 3 lwc lac iter 8, lr 0.00173073  time 8.136076s, mse: 0.00297294
+[2025-08-13 05:22:22 root] (train_utils.py 153): INFO layer 3 lwc lac iter 9, lr 0.00125375  time 8.117103s, mse: 0.00295314
+[2025-08-13 05:22:30 root] (train_utils.py 153): INFO layer 3 lwc lac iter 10, lr 0.00083135  time 8.129575s, mse: 0.00293895
+[2025-08-13 05:22:38 root] (train_utils.py 153): INFO layer 3 lwc lac iter 11, lr 0.00048198  time 8.118258s, mse: 0.00292295
+[2025-08-13 05:22:46 root] (train_utils.py 153): INFO layer 3 lwc lac iter 12, lr 0.00022092  time 8.144569s, mse: 0.00290991
+[2025-08-13 05:22:54 root] (train_utils.py 153): INFO layer 3 lwc lac iter 13, lr 0.00005958  time 8.156370s, mse: 0.00289908
+[2025-08-13 05:23:02 root] (train_utils.py 153): INFO layer 3 lwc lac iter 14, lr 0.00000500  time 8.192041s, mse: 0.00289558
+[2025-08-13 05:23:03 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:23:03 root] (train_utils.py 90): INFO ========= Layer 4 =========
+[2025-08-13 05:23:18 root] (train_utils.py 153): INFO layer 4 lwc lac iter 0, lr 0.00494542  time 9.003287s, mse: 0.01621613
+[2025-08-13 05:23:26 root] (train_utils.py 153): INFO layer 4 lwc lac iter 1, lr 0.00478408  time 8.116630s, mse: 0.00798116
+[2025-08-13 05:23:34 root] (train_utils.py 153): INFO layer 4 lwc lac iter 2, lr 0.00452302  time 8.129265s, mse: 0.00592843
+[2025-08-13 05:23:42 root] (train_utils.py 153): INFO layer 4 lwc lac iter 3, lr 0.00417365  time 8.128802s, mse: 0.00554551
+[2025-08-13 05:23:50 root] (train_utils.py 153): INFO layer 4 lwc lac iter 4, lr 0.00375125  time 8.119314s, mse: 0.00543525
+[2025-08-13 05:23:59 root] (train_utils.py 153): INFO layer 4 lwc lac iter 5, lr 0.00327427  time 8.186757s, mse: 0.00537526
+[2025-08-13 05:24:07 root] (train_utils.py 153): INFO layer 4 lwc lac iter 6, lr 0.00276356  time 8.140240s, mse: 0.00532604
+[2025-08-13 05:24:15 root] (train_utils.py 153): INFO layer 4 lwc lac iter 7, lr 0.00224144  time 8.130199s, mse: 0.00528711
+[2025-08-13 05:24:23 root] (train_utils.py 153): INFO layer 4 lwc lac iter 8, lr 0.00173073  time 8.137559s, mse: 0.00525194
+[2025-08-13 05:24:31 root] (train_utils.py 153): INFO layer 4 lwc lac iter 9, lr 0.00125375  time 8.119368s, mse: 0.00522906
+[2025-08-13 05:24:39 root] (train_utils.py 153): INFO layer 4 lwc lac iter 10, lr 0.00083135  time 8.119397s, mse: 0.00519858
+[2025-08-13 05:24:47 root] (train_utils.py 153): INFO layer 4 lwc lac iter 11, lr 0.00048198  time 8.129533s, mse: 0.00517056
+[2025-08-13 05:24:56 root] (train_utils.py 153): INFO layer 4 lwc lac iter 12, lr 0.00022092  time 8.125159s, mse: 0.00514736
+[2025-08-13 05:25:04 root] (train_utils.py 153): INFO layer 4 lwc lac iter 13, lr 0.00005958  time 8.124904s, mse: 0.00513246
+[2025-08-13 05:25:12 root] (train_utils.py 153): INFO layer 4 lwc lac iter 14, lr 0.00000500  time 8.122801s, mse: 0.00511937
+[2025-08-13 05:25:12 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:25:12 root] (train_utils.py 90): INFO ========= Layer 5 =========
+[2025-08-13 05:25:27 root] (train_utils.py 153): INFO layer 5 lwc lac iter 0, lr 0.00494542  time 9.018916s, mse: 0.02154241
+[2025-08-13 05:25:36 root] (train_utils.py 153): INFO layer 5 lwc lac iter 1, lr 0.00478408  time 8.135013s, mse: 0.01178992
+[2025-08-13 05:25:44 root] (train_utils.py 153): INFO layer 5 lwc lac iter 2, lr 0.00452302  time 8.119044s, mse: 0.00873359
+[2025-08-13 05:25:52 root] (train_utils.py 153): INFO layer 5 lwc lac iter 3, lr 0.00417365  time 8.117150s, mse: 0.00823571
+[2025-08-13 05:26:00 root] (train_utils.py 153): INFO layer 5 lwc lac iter 4, lr 0.00375125  time 8.123416s, mse: 0.00808909
+[2025-08-13 05:26:08 root] (train_utils.py 153): INFO layer 5 lwc lac iter 5, lr 0.00327427  time 8.150229s, mse: 0.00801517
+[2025-08-13 05:26:16 root] (train_utils.py 153): INFO layer 5 lwc lac iter 6, lr 0.00276356  time 8.124730s, mse: 0.00795922
+[2025-08-13 05:26:24 root] (train_utils.py 153): INFO layer 5 lwc lac iter 7, lr 0.00224144  time 8.115726s, mse: 0.00790907
+[2025-08-13 05:26:32 root] (train_utils.py 153): INFO layer 5 lwc lac iter 8, lr 0.00173073  time 8.117049s, mse: 0.00787071
+[2025-08-13 05:26:41 root] (train_utils.py 153): INFO layer 5 lwc lac iter 9, lr 0.00125375  time 8.139697s, mse: 0.00783001
+[2025-08-13 05:26:49 root] (train_utils.py 153): INFO layer 5 lwc lac iter 10, lr 0.00083135  time 8.123904s, mse: 0.00779860
+[2025-08-13 05:26:57 root] (train_utils.py 153): INFO layer 5 lwc lac iter 11, lr 0.00048198  time 8.125495s, mse: 0.00777222
+[2025-08-13 05:27:05 root] (train_utils.py 153): INFO layer 5 lwc lac iter 12, lr 0.00022092  time 8.119724s, mse: 0.00774497
+[2025-08-13 05:27:13 root] (train_utils.py 153): INFO layer 5 lwc lac iter 13, lr 0.00005958  time 8.129526s, mse: 0.00773203
+[2025-08-13 05:27:21 root] (train_utils.py 153): INFO layer 5 lwc lac iter 14, lr 0.00000500  time 8.117386s, mse: 0.00772316
+[2025-08-13 05:27:21 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:27:22 root] (train_utils.py 90): INFO ========= Layer 6 =========
+[2025-08-13 05:27:37 root] (train_utils.py 153): INFO layer 6 lwc lac iter 0, lr 0.00494542  time 8.992519s, mse: 0.03227394
+[2025-08-13 05:27:45 root] (train_utils.py 153): INFO layer 6 lwc lac iter 1, lr 0.00478408  time 8.122556s, mse: 0.01739492
+[2025-08-13 05:27:53 root] (train_utils.py 153): INFO layer 6 lwc lac iter 2, lr 0.00452302  time 8.118721s, mse: 0.01297951
+[2025-08-13 05:28:01 root] (train_utils.py 153): INFO layer 6 lwc lac iter 3, lr 0.00417365  time 8.126494s, mse: 0.01226812
+[2025-08-13 05:28:10 root] (train_utils.py 153): INFO layer 6 lwc lac iter 4, lr 0.00375125  time 8.131558s, mse: 0.01203739
+[2025-08-13 05:28:18 root] (train_utils.py 153): INFO layer 6 lwc lac iter 5, lr 0.00327427  time 8.124964s, mse: 0.01190292
+[2025-08-13 05:28:26 root] (train_utils.py 153): INFO layer 6 lwc lac iter 6, lr 0.00276356  time 8.120393s, mse: 0.01181394
+[2025-08-13 05:28:34 root] (train_utils.py 153): INFO layer 6 lwc lac iter 7, lr 0.00224144  time 8.159677s, mse: 0.01176234
+[2025-08-13 05:28:42 root] (train_utils.py 153): INFO layer 6 lwc lac iter 8, lr 0.00173073  time 8.137764s, mse: 0.01168935
+[2025-08-13 05:28:50 root] (train_utils.py 153): INFO layer 6 lwc lac iter 9, lr 0.00125375  time 8.141184s, mse: 0.01164388
+[2025-08-13 05:28:58 root] (train_utils.py 153): INFO layer 6 lwc lac iter 10, lr 0.00083135  time 8.123406s, mse: 0.01160998
+[2025-08-13 05:29:06 root] (train_utils.py 153): INFO layer 6 lwc lac iter 11, lr 0.00048198  time 8.127429s, mse: 0.01155980
+[2025-08-13 05:29:15 root] (train_utils.py 153): INFO layer 6 lwc lac iter 12, lr 0.00022092  time 8.139492s, mse: 0.01153513
+[2025-08-13 05:29:23 root] (train_utils.py 153): INFO layer 6 lwc lac iter 13, lr 0.00005958  time 8.126099s, mse: 0.01149700
+[2025-08-13 05:29:31 root] (train_utils.py 153): INFO layer 6 lwc lac iter 14, lr 0.00000500  time 8.120255s, mse: 0.01149175
+[2025-08-13 05:29:31 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:29:31 root] (train_utils.py 90): INFO ========= Layer 7 =========
+[2025-08-13 05:29:47 root] (train_utils.py 153): INFO layer 7 lwc lac iter 0, lr 0.00494542  time 9.005868s, mse: 0.04461961
+[2025-08-13 05:29:55 root] (train_utils.py 153): INFO layer 7 lwc lac iter 1, lr 0.00478408  time 8.124120s, mse: 0.02377817
+[2025-08-13 05:30:03 root] (train_utils.py 153): INFO layer 7 lwc lac iter 2, lr 0.00452302  time 8.118689s, mse: 0.01774141
+[2025-08-13 05:30:11 root] (train_utils.py 153): INFO layer 7 lwc lac iter 3, lr 0.00417365  time 8.119039s, mse: 0.01672317
+[2025-08-13 05:30:19 root] (train_utils.py 153): INFO layer 7 lwc lac iter 4, lr 0.00375125  time 8.127780s, mse: 0.01641608
+[2025-08-13 05:30:27 root] (train_utils.py 153): INFO layer 7 lwc lac iter 5, lr 0.00327427  time 8.142366s, mse: 0.01625732
+[2025-08-13 05:30:35 root] (train_utils.py 153): INFO layer 7 lwc lac iter 6, lr 0.00276356  time 8.121387s, mse: 0.01613706
+[2025-08-13 05:30:43 root] (train_utils.py 153): INFO layer 7 lwc lac iter 7, lr 0.00224144  time 8.119037s, mse: 0.01601872
+[2025-08-13 05:30:52 root] (train_utils.py 153): INFO layer 7 lwc lac iter 8, lr 0.00173073  time 8.128603s, mse: 0.01595113
+[2025-08-13 05:31:00 root] (train_utils.py 153): INFO layer 7 lwc lac iter 9, lr 0.00125375  time 8.133620s, mse: 0.01589695
+[2025-08-13 05:31:08 root] (train_utils.py 153): INFO layer 7 lwc lac iter 10, lr 0.00083135  time 8.138002s, mse: 0.01583232
+[2025-08-13 05:31:16 root] (train_utils.py 153): INFO layer 7 lwc lac iter 11, lr 0.00048198  time 8.116351s, mse: 0.01577394
+[2025-08-13 05:31:24 root] (train_utils.py 153): INFO layer 7 lwc lac iter 12, lr 0.00022092  time 8.125320s, mse: 0.01574772
+[2025-08-13 05:31:32 root] (train_utils.py 153): INFO layer 7 lwc lac iter 13, lr 0.00005958  time 8.130518s, mse: 0.01571452
+[2025-08-13 05:31:40 root] (train_utils.py 153): INFO layer 7 lwc lac iter 14, lr 0.00000500  time 8.130482s, mse: 0.01569990
+[2025-08-13 05:31:41 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:31:41 root] (train_utils.py 90): INFO ========= Layer 8 =========
+[2025-08-13 05:31:56 root] (train_utils.py 153): INFO layer 8 lwc lac iter 0, lr 0.00494542  time 8.999396s, mse: 0.05057552
+[2025-08-13 05:32:04 root] (train_utils.py 153): INFO layer 8 lwc lac iter 1, lr 0.00478408  time 8.147534s, mse: 0.02993886
+[2025-08-13 05:32:12 root] (train_utils.py 153): INFO layer 8 lwc lac iter 2, lr 0.00452302  time 8.123380s, mse: 0.02264615
+[2025-08-13 05:32:20 root] (train_utils.py 153): INFO layer 8 lwc lac iter 3, lr 0.00417365  time 8.123178s, mse: 0.02174707
+[2025-08-13 05:32:29 root] (train_utils.py 153): INFO layer 8 lwc lac iter 4, lr 0.00375125  time 8.118696s, mse: 0.02144242
+[2025-08-13 05:32:37 root] (train_utils.py 153): INFO layer 8 lwc lac iter 5, lr 0.00327427  time 8.127105s, mse: 0.02127906
+[2025-08-13 05:32:45 root] (train_utils.py 153): INFO layer 8 lwc lac iter 6, lr 0.00276356  time 8.135623s, mse: 0.02115655
+[2025-08-13 05:32:53 root] (train_utils.py 153): INFO layer 8 lwc lac iter 7, lr 0.00224144  time 8.125096s, mse: 0.02102626
+[2025-08-13 05:33:01 root] (train_utils.py 153): INFO layer 8 lwc lac iter 8, lr 0.00173073  time 8.114687s, mse: 0.02093518
+[2025-08-13 05:33:09 root] (train_utils.py 153): INFO layer 8 lwc lac iter 9, lr 0.00125375  time 8.135360s, mse: 0.02084381
+[2025-08-13 05:33:17 root] (train_utils.py 153): INFO layer 8 lwc lac iter 10, lr 0.00083135  time 8.129740s, mse: 0.02076148
+[2025-08-13 05:33:25 root] (train_utils.py 153): INFO layer 8 lwc lac iter 11, lr 0.00048198  time 8.126421s, mse: 0.02068437
+[2025-08-13 05:33:34 root] (train_utils.py 153): INFO layer 8 lwc lac iter 12, lr 0.00022092  time 8.117902s, mse: 0.02063101
+[2025-08-13 05:33:42 root] (train_utils.py 153): INFO layer 8 lwc lac iter 13, lr 0.00005958  time 8.129839s, mse: 0.02056907
+[2025-08-13 05:33:50 root] (train_utils.py 153): INFO layer 8 lwc lac iter 14, lr 0.00000500  time 8.121094s, mse: 0.02054462
+[2025-08-13 05:33:50 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:33:50 root] (train_utils.py 90): INFO ========= Layer 9 =========
+[2025-08-13 05:34:06 root] (train_utils.py 153): INFO layer 9 lwc lac iter 0, lr 0.00494542  time 9.086286s, mse: 0.06740151
+[2025-08-13 05:34:14 root] (train_utils.py 153): INFO layer 9 lwc lac iter 1, lr 0.00478408  time 8.129290s, mse: 0.03772821
+[2025-08-13 05:34:22 root] (train_utils.py 153): INFO layer 9 lwc lac iter 2, lr 0.00452302  time 8.143432s, mse: 0.02827288
+[2025-08-13 05:34:30 root] (train_utils.py 153): INFO layer 9 lwc lac iter 3, lr 0.00417365  time 8.128777s, mse: 0.02680674
+[2025-08-13 05:34:38 root] (train_utils.py 153): INFO layer 9 lwc lac iter 4, lr 0.00375125  time 8.148750s, mse: 0.02631727
+[2025-08-13 05:34:46 root] (train_utils.py 153): INFO layer 9 lwc lac iter 5, lr 0.00327427  time 8.146221s, mse: 0.02604385
+[2025-08-13 05:34:54 root] (train_utils.py 153): INFO layer 9 lwc lac iter 6, lr 0.00276356  time 8.121249s, mse: 0.02583575
+[2025-08-13 05:35:03 root] (train_utils.py 153): INFO layer 9 lwc lac iter 7, lr 0.00224144  time 8.117934s, mse: 0.02571392
+[2025-08-13 05:35:11 root] (train_utils.py 153): INFO layer 9 lwc lac iter 8, lr 0.00173073  time 8.123143s, mse: 0.02557865
+[2025-08-13 05:35:19 root] (train_utils.py 153): INFO layer 9 lwc lac iter 9, lr 0.00125375  time 8.124534s, mse: 0.02551423
+[2025-08-13 05:35:27 root] (train_utils.py 153): INFO layer 9 lwc lac iter 10, lr 0.00083135  time 8.122215s, mse: 0.02542553
+[2025-08-13 05:35:35 root] (train_utils.py 153): INFO layer 9 lwc lac iter 11, lr 0.00048198  time 8.114483s, mse: 0.02534744
+[2025-08-13 05:35:43 root] (train_utils.py 153): INFO layer 9 lwc lac iter 12, lr 0.00022092  time 8.115477s, mse: 0.02529690
+[2025-08-13 05:35:51 root] (train_utils.py 153): INFO layer 9 lwc lac iter 13, lr 0.00005958  time 8.138944s, mse: 0.02525403
+[2025-08-13 05:35:59 root] (train_utils.py 153): INFO layer 9 lwc lac iter 14, lr 0.00000500  time 8.122656s, mse: 0.02522394
+[2025-08-13 05:36:00 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:36:00 root] (train_utils.py 90): INFO ========= Layer 10 =========
+[2025-08-13 05:36:15 root] (train_utils.py 153): INFO layer 10 lwc lac iter 0, lr 0.00494542  time 9.019395s, mse: 0.07556268
+[2025-08-13 05:36:23 root] (train_utils.py 153): INFO layer 10 lwc lac iter 1, lr 0.00478408  time 8.128119s, mse: 0.04509686
+[2025-08-13 05:36:31 root] (train_utils.py 153): INFO layer 10 lwc lac iter 2, lr 0.00452302  time 8.118964s, mse: 0.03431412
+[2025-08-13 05:36:40 root] (train_utils.py 153): INFO layer 10 lwc lac iter 3, lr 0.00417365  time 8.118720s, mse: 0.03291017
+[2025-08-13 05:36:48 root] (train_utils.py 153): INFO layer 10 lwc lac iter 4, lr 0.00375125  time 8.140191s, mse: 0.03246820
+[2025-08-13 05:36:56 root] (train_utils.py 153): INFO layer 10 lwc lac iter 5, lr 0.00327427  time 8.132358s, mse: 0.03221269
+[2025-08-13 05:37:04 root] (train_utils.py 153): INFO layer 10 lwc lac iter 6, lr 0.00276356  time 8.127842s, mse: 0.03199589
+[2025-08-13 05:37:12 root] (train_utils.py 153): INFO layer 10 lwc lac iter 7, lr 0.00224144  time 8.127723s, mse: 0.03187907
+[2025-08-13 05:37:20 root] (train_utils.py 153): INFO layer 10 lwc lac iter 8, lr 0.00173073  time 8.134082s, mse: 0.03171388
+[2025-08-13 05:37:28 root] (train_utils.py 153): INFO layer 10 lwc lac iter 9, lr 0.00125375  time 8.130181s, mse: 0.03154351
+[2025-08-13 05:37:36 root] (train_utils.py 153): INFO layer 10 lwc lac iter 10, lr 0.00083135  time 8.120842s, mse: 0.03147513
+[2025-08-13 05:37:45 root] (train_utils.py 153): INFO layer 10 lwc lac iter 11, lr 0.00048198  time 8.128467s, mse: 0.03133198
+[2025-08-13 05:37:53 root] (train_utils.py 153): INFO layer 10 lwc lac iter 12, lr 0.00022092  time 8.121217s, mse: 0.03128201
+[2025-08-13 05:38:01 root] (train_utils.py 153): INFO layer 10 lwc lac iter 13, lr 0.00005958  time 8.138172s, mse: 0.03125056
+[2025-08-13 05:38:09 root] (train_utils.py 153): INFO layer 10 lwc lac iter 14, lr 0.00000500  time 8.116131s, mse: 0.03121094
+[2025-08-13 05:38:09 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:38:09 root] (train_utils.py 90): INFO ========= Layer 11 =========
+[2025-08-13 05:38:25 root] (train_utils.py 153): INFO layer 11 lwc lac iter 0, lr 0.00494542  time 9.078121s, mse: 0.07898554
+[2025-08-13 05:38:33 root] (train_utils.py 153): INFO layer 11 lwc lac iter 1, lr 0.00478408  time 8.117087s, mse: 0.04826683
+[2025-08-13 05:38:41 root] (train_utils.py 153): INFO layer 11 lwc lac iter 2, lr 0.00452302  time 8.117597s, mse: 0.03666162
+[2025-08-13 05:38:49 root] (train_utils.py 153): INFO layer 11 lwc lac iter 3, lr 0.00417365  time 8.132102s, mse: 0.03530042
+[2025-08-13 05:38:57 root] (train_utils.py 153): INFO layer 11 lwc lac iter 4, lr 0.00375125  time 8.137244s, mse: 0.03482207
+[2025-08-13 05:39:05 root] (train_utils.py 153): INFO layer 11 lwc lac iter 5, lr 0.00327427  time 8.127723s, mse: 0.03457110
+[2025-08-13 05:39:14 root] (train_utils.py 153): INFO layer 11 lwc lac iter 6, lr 0.00276356  time 8.126503s, mse: 0.03436701
+[2025-08-13 05:39:22 root] (train_utils.py 153): INFO layer 11 lwc lac iter 7, lr 0.00224144  time 8.141902s, mse: 0.03417734
+[2025-08-13 05:39:30 root] (train_utils.py 153): INFO layer 11 lwc lac iter 8, lr 0.00173073  time 8.124403s, mse: 0.03399370
+[2025-08-13 05:39:38 root] (train_utils.py 153): INFO layer 11 lwc lac iter 9, lr 0.00125375  time 8.119689s, mse: 0.03387577
+[2025-08-13 05:39:46 root] (train_utils.py 153): INFO layer 11 lwc lac iter 10, lr 0.00083135  time 8.116982s, mse: 0.03375894
+[2025-08-13 05:39:54 root] (train_utils.py 153): INFO layer 11 lwc lac iter 11, lr 0.00048198  time 8.136351s, mse: 0.03368301
+[2025-08-13 05:40:02 root] (train_utils.py 153): INFO layer 11 lwc lac iter 12, lr 0.00022092  time 8.121923s, mse: 0.03357885
+[2025-08-13 05:40:10 root] (train_utils.py 153): INFO layer 11 lwc lac iter 13, lr 0.00005958  time 8.121927s, mse: 0.03351000
+[2025-08-13 05:40:19 root] (train_utils.py 153): INFO layer 11 lwc lac iter 14, lr 0.00000500  time 8.117933s, mse: 0.03347386
+[2025-08-13 05:40:19 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:40:19 root] (train_utils.py 90): INFO ========= Layer 12 =========
+[2025-08-13 05:40:35 root] (train_utils.py 153): INFO layer 12 lwc lac iter 0, lr 0.00494542  time 9.019538s, mse: 0.09095136
+[2025-08-13 05:40:43 root] (train_utils.py 153): INFO layer 12 lwc lac iter 1, lr 0.00478408  time 8.133197s, mse: 0.05504053
+[2025-08-13 05:40:51 root] (train_utils.py 153): INFO layer 12 lwc lac iter 2, lr 0.00452302  time 8.119944s, mse: 0.04186248
+[2025-08-13 05:40:59 root] (train_utils.py 153): INFO layer 12 lwc lac iter 3, lr 0.00417365  time 8.127311s, mse: 0.04029176
+[2025-08-13 05:41:07 root] (train_utils.py 153): INFO layer 12 lwc lac iter 4, lr 0.00375125  time 8.133710s, mse: 0.03974234
+[2025-08-13 05:41:15 root] (train_utils.py 153): INFO layer 12 lwc lac iter 5, lr 0.00327427  time 8.120291s, mse: 0.03945911
+[2025-08-13 05:41:23 root] (train_utils.py 153): INFO layer 12 lwc lac iter 6, lr 0.00276356  time 8.114774s, mse: 0.03924729
+[2025-08-13 05:41:31 root] (train_utils.py 153): INFO layer 12 lwc lac iter 7, lr 0.00224144  time 8.128074s, mse: 0.03905434
+[2025-08-13 05:41:40 root] (train_utils.py 153): INFO layer 12 lwc lac iter 8, lr 0.00173073  time 8.130847s, mse: 0.03893194
+[2025-08-13 05:41:48 root] (train_utils.py 153): INFO layer 12 lwc lac iter 9, lr 0.00125375  time 8.121276s, mse: 0.03876229
+[2025-08-13 05:41:56 root] (train_utils.py 153): INFO layer 12 lwc lac iter 10, lr 0.00083135  time 8.130428s, mse: 0.03861927
+[2025-08-13 05:42:04 root] (train_utils.py 153): INFO layer 12 lwc lac iter 11, lr 0.00048198  time 8.136324s, mse: 0.03849864
+[2025-08-13 05:42:12 root] (train_utils.py 153): INFO layer 12 lwc lac iter 12, lr 0.00022092  time 8.132012s, mse: 0.03838327
+[2025-08-13 05:42:20 root] (train_utils.py 153): INFO layer 12 lwc lac iter 13, lr 0.00005958  time 8.112140s, mse: 0.03830106
+[2025-08-13 05:42:28 root] (train_utils.py 153): INFO layer 12 lwc lac iter 14, lr 0.00000500  time 8.124635s, mse: 0.03825135
+[2025-08-13 05:42:29 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:42:29 root] (train_utils.py 90): INFO ========= Layer 13 =========
+[2025-08-13 05:42:44 root] (train_utils.py 153): INFO layer 13 lwc lac iter 0, lr 0.00494542  time 8.996821s, mse: 0.11420108
+[2025-08-13 05:42:52 root] (train_utils.py 153): INFO layer 13 lwc lac iter 1, lr 0.00478408  time 8.115826s, mse: 0.06587208
+[2025-08-13 05:43:00 root] (train_utils.py 153): INFO layer 13 lwc lac iter 2, lr 0.00452302  time 8.112201s, mse: 0.04908122
+[2025-08-13 05:43:09 root] (train_utils.py 153): INFO layer 13 lwc lac iter 3, lr 0.00417365  time 8.139463s, mse: 0.04656050
+[2025-08-13 05:43:17 root] (train_utils.py 153): INFO layer 13 lwc lac iter 4, lr 0.00375125  time 8.115479s, mse: 0.04589075
+[2025-08-13 05:43:25 root] (train_utils.py 153): INFO layer 13 lwc lac iter 5, lr 0.00327427  time 8.122061s, mse: 0.04547210
+[2025-08-13 05:43:33 root] (train_utils.py 153): INFO layer 13 lwc lac iter 6, lr 0.00276356  time 8.137746s, mse: 0.04520699
+[2025-08-13 05:43:41 root] (train_utils.py 153): INFO layer 13 lwc lac iter 7, lr 0.00224144  time 8.138114s, mse: 0.04497025
+[2025-08-13 05:43:49 root] (train_utils.py 153): INFO layer 13 lwc lac iter 8, lr 0.00173073  time 8.116921s, mse: 0.04474093
+[2025-08-13 05:43:57 root] (train_utils.py 153): INFO layer 13 lwc lac iter 9, lr 0.00125375  time 8.113005s, mse: 0.04456305
+[2025-08-13 05:44:05 root] (train_utils.py 153): INFO layer 13 lwc lac iter 10, lr 0.00083135  time 8.131843s, mse: 0.04436947
+[2025-08-13 05:44:14 root] (train_utils.py 153): INFO layer 13 lwc lac iter 11, lr 0.00048198  time 8.134016s, mse: 0.04421019
+[2025-08-13 05:44:22 root] (train_utils.py 153): INFO layer 13 lwc lac iter 12, lr 0.00022092  time 8.115620s, mse: 0.04407955
+[2025-08-13 05:44:30 root] (train_utils.py 153): INFO layer 13 lwc lac iter 13, lr 0.00005958  time 8.114684s, mse: 0.04400610
+[2025-08-13 05:44:38 root] (train_utils.py 153): INFO layer 13 lwc lac iter 14, lr 0.00000500  time 8.144979s, mse: 0.04398615
+[2025-08-13 05:44:39 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:44:39 root] (train_utils.py 90): INFO ========= Layer 14 =========
+[2025-08-13 05:44:54 root] (train_utils.py 153): INFO layer 14 lwc lac iter 0, lr 0.00494542  time 9.038342s, mse: 0.11915710
+[2025-08-13 05:45:02 root] (train_utils.py 153): INFO layer 14 lwc lac iter 1, lr 0.00478408  time 8.141249s, mse: 0.07369182
+[2025-08-13 05:45:10 root] (train_utils.py 153): INFO layer 14 lwc lac iter 2, lr 0.00452302  time 8.137773s, mse: 0.05610342
+[2025-08-13 05:45:18 root] (train_utils.py 153): INFO layer 14 lwc lac iter 3, lr 0.00417365  time 8.117957s, mse: 0.05413381
+[2025-08-13 05:45:26 root] (train_utils.py 153): INFO layer 14 lwc lac iter 4, lr 0.00375125  time 8.116524s, mse: 0.05348917
+[2025-08-13 05:45:35 root] (train_utils.py 153): INFO layer 14 lwc lac iter 5, lr 0.00327427  time 8.142134s, mse: 0.05312571
+[2025-08-13 05:45:43 root] (train_utils.py 153): INFO layer 14 lwc lac iter 6, lr 0.00276356  time 8.144908s, mse: 0.05282976
+[2025-08-13 05:45:51 root] (train_utils.py 153): INFO layer 14 lwc lac iter 7, lr 0.00224144  time 8.114123s, mse: 0.05262502
+[2025-08-13 05:45:59 root] (train_utils.py 153): INFO layer 14 lwc lac iter 8, lr 0.00173073  time 8.110332s, mse: 0.05242618
+[2025-08-13 05:46:07 root] (train_utils.py 153): INFO layer 14 lwc lac iter 9, lr 0.00125375  time 8.115092s, mse: 0.05222740
+[2025-08-13 05:46:15 root] (train_utils.py 153): INFO layer 14 lwc lac iter 10, lr 0.00083135  time 8.115215s, mse: 0.05206994
+[2025-08-13 05:46:23 root] (train_utils.py 153): INFO layer 14 lwc lac iter 11, lr 0.00048198  time 8.142026s, mse: 0.05188335
+[2025-08-13 05:46:32 root] (train_utils.py 153): INFO layer 14 lwc lac iter 12, lr 0.00022092  time 8.140047s, mse: 0.05175938
+[2025-08-13 05:46:40 root] (train_utils.py 153): INFO layer 14 lwc lac iter 13, lr 0.00005958  time 8.123645s, mse: 0.05166762
+[2025-08-13 05:46:48 root] (train_utils.py 153): INFO layer 14 lwc lac iter 14, lr 0.00000500  time 8.115833s, mse: 0.05163355
+[2025-08-13 05:46:48 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:46:48 root] (train_utils.py 90): INFO ========= Layer 15 =========
+[2025-08-13 05:47:04 root] (train_utils.py 153): INFO layer 15 lwc lac iter 0, lr 0.00494542  time 9.056597s, mse: 0.15531327
+[2025-08-13 05:47:12 root] (train_utils.py 153): INFO layer 15 lwc lac iter 1, lr 0.00478408  time 8.121187s, mse: 0.08937441
+[2025-08-13 05:47:20 root] (train_utils.py 153): INFO layer 15 lwc lac iter 2, lr 0.00452302  time 8.120044s, mse: 0.06709328
+[2025-08-13 05:47:28 root] (train_utils.py 153): INFO layer 15 lwc lac iter 3, lr 0.00417365  time 8.122104s, mse: 0.06417999
+[2025-08-13 05:47:36 root] (train_utils.py 153): INFO layer 15 lwc lac iter 4, lr 0.00375125  time 8.164370s, mse: 0.06328995
+[2025-08-13 05:47:44 root] (train_utils.py 153): INFO layer 15 lwc lac iter 5, lr 0.00327427  time 8.119960s, mse: 0.06276844
+[2025-08-13 05:47:52 root] (train_utils.py 153): INFO layer 15 lwc lac iter 6, lr 0.00276356  time 8.131701s, mse: 0.06242019
+[2025-08-13 05:48:01 root] (train_utils.py 153): INFO layer 15 lwc lac iter 7, lr 0.00224144  time 8.164743s, mse: 0.06214939
+[2025-08-13 05:48:09 root] (train_utils.py 153): INFO layer 15 lwc lac iter 8, lr 0.00173073  time 8.183710s, mse: 0.06190379
+[2025-08-13 05:48:17 root] (train_utils.py 153): INFO layer 15 lwc lac iter 9, lr 0.00125375  time 8.119182s, mse: 0.06169449
+[2025-08-13 05:48:25 root] (train_utils.py 153): INFO layer 15 lwc lac iter 10, lr 0.00083135  time 8.141607s, mse: 0.06145939
+[2025-08-13 05:48:33 root] (train_utils.py 153): INFO layer 15 lwc lac iter 11, lr 0.00048198  time 8.121812s, mse: 0.06133507
+[2025-08-13 05:48:41 root] (train_utils.py 153): INFO layer 15 lwc lac iter 12, lr 0.00022092  time 8.160178s, mse: 0.06122724
+[2025-08-13 05:48:49 root] (train_utils.py 153): INFO layer 15 lwc lac iter 13, lr 0.00005958  time 8.136796s, mse: 0.06112498
+[2025-08-13 05:48:58 root] (train_utils.py 153): INFO layer 15 lwc lac iter 14, lr 0.00000500  time 8.142782s, mse: 0.06107633
+[2025-08-13 05:48:58 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:48:58 root] (train_utils.py 90): INFO ========= Layer 16 =========
+[2025-08-13 05:49:13 root] (train_utils.py 153): INFO layer 16 lwc lac iter 0, lr 0.00494542  time 9.037622s, mse: 0.20210034
+[2025-08-13 05:49:22 root] (train_utils.py 153): INFO layer 16 lwc lac iter 1, lr 0.00478408  time 8.157415s, mse: 0.11760233
+[2025-08-13 05:49:30 root] (train_utils.py 153): INFO layer 16 lwc lac iter 2, lr 0.00452302  time 8.162384s, mse: 0.08878641
+[2025-08-13 05:49:38 root] (train_utils.py 153): INFO layer 16 lwc lac iter 3, lr 0.00417365  time 8.206157s, mse: 0.08444715
+[2025-08-13 05:49:46 root] (train_utils.py 153): INFO layer 16 lwc lac iter 4, lr 0.00375125  time 8.189703s, mse: 0.08307857
+[2025-08-13 05:49:54 root] (train_utils.py 153): INFO layer 16 lwc lac iter 5, lr 0.00327427  time 8.181156s, mse: 0.08232807
+[2025-08-13 05:50:03 root] (train_utils.py 153): INFO layer 16 lwc lac iter 6, lr 0.00276356  time 8.180375s, mse: 0.08180132
+[2025-08-13 05:50:11 root] (train_utils.py 153): INFO layer 16 lwc lac iter 7, lr 0.00224144  time 8.197016s, mse: 0.08132792
+[2025-08-13 05:50:19 root] (train_utils.py 153): INFO layer 16 lwc lac iter 8, lr 0.00173073  time 8.205236s, mse: 0.08098212
+[2025-08-13 05:50:27 root] (train_utils.py 153): INFO layer 16 lwc lac iter 9, lr 0.00125375  time 8.193017s, mse: 0.08066238
+[2025-08-13 05:50:35 root] (train_utils.py 153): INFO layer 16 lwc lac iter 10, lr 0.00083135  time 8.184329s, mse: 0.08046166
+[2025-08-13 05:50:44 root] (train_utils.py 153): INFO layer 16 lwc lac iter 11, lr 0.00048198  time 8.215735s, mse: 0.08021243
+[2025-08-13 05:50:52 root] (train_utils.py 153): INFO layer 16 lwc lac iter 12, lr 0.00022092  time 8.185984s, mse: 0.07999319
+[2025-08-13 05:51:00 root] (train_utils.py 153): INFO layer 16 lwc lac iter 13, lr 0.00005958  time 8.194824s, mse: 0.07987487
+[2025-08-13 05:51:08 root] (train_utils.py 153): INFO layer 16 lwc lac iter 14, lr 0.00000500  time 8.215307s, mse: 0.07977117
+[2025-08-13 05:51:09 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:51:09 root] (train_utils.py 90): INFO ========= Layer 17 =========
+[2025-08-13 05:51:24 root] (train_utils.py 153): INFO layer 17 lwc lac iter 0, lr 0.00494542  time 9.098065s, mse: 0.20991394
+[2025-08-13 05:51:33 root] (train_utils.py 153): INFO layer 17 lwc lac iter 1, lr 0.00478408  time 8.191224s, mse: 0.12158937
+[2025-08-13 05:51:41 root] (train_utils.py 153): INFO layer 17 lwc lac iter 2, lr 0.00452302  time 8.229988s, mse: 0.09115656
+[2025-08-13 05:51:49 root] (train_utils.py 153): INFO layer 17 lwc lac iter 3, lr 0.00417365  time 8.205742s, mse: 0.08685472
+[2025-08-13 05:51:57 root] (train_utils.py 153): INFO layer 17 lwc lac iter 4, lr 0.00375125  time 8.154210s, mse: 0.08527081
+[2025-08-13 05:52:05 root] (train_utils.py 153): INFO layer 17 lwc lac iter 5, lr 0.00327427  time 8.219933s, mse: 0.08454881
+[2025-08-13 05:52:14 root] (train_utils.py 153): INFO layer 17 lwc lac iter 6, lr 0.00276356  time 8.165009s, mse: 0.08394589
+[2025-08-13 05:52:22 root] (train_utils.py 153): INFO layer 17 lwc lac iter 7, lr 0.00224144  time 8.196847s, mse: 0.08349042
+[2025-08-13 05:52:30 root] (train_utils.py 153): INFO layer 17 lwc lac iter 8, lr 0.00173073  time 8.199788s, mse: 0.08315188
+[2025-08-13 05:52:38 root] (train_utils.py 153): INFO layer 17 lwc lac iter 9, lr 0.00125375  time 8.230517s, mse: 0.08286102
+[2025-08-13 05:52:46 root] (train_utils.py 153): INFO layer 17 lwc lac iter 10, lr 0.00083135  time 8.241794s, mse: 0.08258875
+[2025-08-13 05:52:55 root] (train_utils.py 153): INFO layer 17 lwc lac iter 11, lr 0.00048198  time 8.296270s, mse: 0.08232681
+[2025-08-13 05:53:03 root] (train_utils.py 153): INFO layer 17 lwc lac iter 12, lr 0.00022092  time 8.175576s, mse: 0.08215295
+[2025-08-13 05:53:11 root] (train_utils.py 153): INFO layer 17 lwc lac iter 13, lr 0.00005958  time 8.218341s, mse: 0.08203508
+[2025-08-13 05:53:19 root] (train_utils.py 153): INFO layer 17 lwc lac iter 14, lr 0.00000500  time 8.212931s, mse: 0.08195965
+[2025-08-13 05:53:20 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:53:20 root] (train_utils.py 90): INFO ========= Layer 18 =========
+[2025-08-13 05:53:36 root] (train_utils.py 153): INFO layer 18 lwc lac iter 0, lr 0.00494542  time 9.045289s, mse: 0.25637954
+[2025-08-13 05:53:44 root] (train_utils.py 153): INFO layer 18 lwc lac iter 1, lr 0.00478408  time 8.204753s, mse: 0.14108260
+[2025-08-13 05:53:52 root] (train_utils.py 153): INFO layer 18 lwc lac iter 2, lr 0.00452302  time 8.213545s, mse: 0.10430979
+[2025-08-13 05:54:00 root] (train_utils.py 153): INFO layer 18 lwc lac iter 3, lr 0.00417365  time 8.249206s, mse: 0.09908417
+[2025-08-13 05:54:09 root] (train_utils.py 153): INFO layer 18 lwc lac iter 4, lr 0.00375125  time 8.209466s, mse: 0.09759977
+[2025-08-13 05:54:17 root] (train_utils.py 153): INFO layer 18 lwc lac iter 5, lr 0.00327427  time 8.210263s, mse: 0.09666391
+[2025-08-13 05:54:25 root] (train_utils.py 153): INFO layer 18 lwc lac iter 6, lr 0.00276356  time 8.230167s, mse: 0.09611706
+[2025-08-13 05:54:33 root] (train_utils.py 153): INFO layer 18 lwc lac iter 7, lr 0.00224144  time 8.172642s, mse: 0.09550501
+[2025-08-13 05:54:41 root] (train_utils.py 153): INFO layer 18 lwc lac iter 8, lr 0.00173073  time 8.243248s, mse: 0.09506378
+[2025-08-13 05:54:50 root] (train_utils.py 153): INFO layer 18 lwc lac iter 9, lr 0.00125375  time 8.221341s, mse: 0.09471848
+[2025-08-13 05:54:58 root] (train_utils.py 153): INFO layer 18 lwc lac iter 10, lr 0.00083135  time 8.205427s, mse: 0.09439817
+[2025-08-13 05:55:06 root] (train_utils.py 153): INFO layer 18 lwc lac iter 11, lr 0.00048198  time 8.195210s, mse: 0.09425513
+[2025-08-13 05:55:14 root] (train_utils.py 153): INFO layer 18 lwc lac iter 12, lr 0.00022092  time 8.164004s, mse: 0.09394173
+[2025-08-13 05:55:22 root] (train_utils.py 153): INFO layer 18 lwc lac iter 13, lr 0.00005958  time 8.242406s, mse: 0.09384025
+[2025-08-13 05:55:31 root] (train_utils.py 153): INFO layer 18 lwc lac iter 14, lr 0.00000500  time 8.210076s, mse: 0.09378551
+[2025-08-13 05:55:31 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:55:31 root] (train_utils.py 90): INFO ========= Layer 19 =========
+[2025-08-13 05:55:47 root] (train_utils.py 153): INFO layer 19 lwc lac iter 0, lr 0.00494542  time 9.109894s, mse: 0.28393543
+[2025-08-13 05:55:55 root] (train_utils.py 153): INFO layer 19 lwc lac iter 1, lr 0.00478408  time 8.205250s, mse: 0.15360123
+[2025-08-13 05:56:03 root] (train_utils.py 153): INFO layer 19 lwc lac iter 2, lr 0.00452302  time 8.164633s, mse: 0.11363817
+[2025-08-13 05:56:11 root] (train_utils.py 153): INFO layer 19 lwc lac iter 3, lr 0.00417365  time 8.203077s, mse: 0.10786515
+[2025-08-13 05:56:20 root] (train_utils.py 153): INFO layer 19 lwc lac iter 4, lr 0.00375125  time 8.192696s, mse: 0.10627135
+[2025-08-13 05:56:28 root] (train_utils.py 153): INFO layer 19 lwc lac iter 5, lr 0.00327427  time 8.149861s, mse: 0.10524228
+[2025-08-13 05:56:36 root] (train_utils.py 153): INFO layer 19 lwc lac iter 6, lr 0.00276356  time 8.190975s, mse: 0.10458908
+[2025-08-13 05:56:44 root] (train_utils.py 153): INFO layer 19 lwc lac iter 7, lr 0.00224144  time 8.224921s, mse: 0.10410722
+[2025-08-13 05:56:52 root] (train_utils.py 153): INFO layer 19 lwc lac iter 8, lr 0.00173073  time 8.205802s, mse: 0.10372487
+[2025-08-13 05:57:01 root] (train_utils.py 153): INFO layer 19 lwc lac iter 9, lr 0.00125375  time 8.170985s, mse: 0.10337930
+[2025-08-13 05:57:09 root] (train_utils.py 153): INFO layer 19 lwc lac iter 10, lr 0.00083135  time 8.211150s, mse: 0.10306232
+[2025-08-13 05:57:17 root] (train_utils.py 153): INFO layer 19 lwc lac iter 11, lr 0.00048198  time 8.216492s, mse: 0.10282541
+[2025-08-13 05:57:25 root] (train_utils.py 153): INFO layer 19 lwc lac iter 12, lr 0.00022092  time 8.159609s, mse: 0.10263358
+[2025-08-13 05:57:33 root] (train_utils.py 153): INFO layer 19 lwc lac iter 13, lr 0.00005958  time 8.232397s, mse: 0.10254987
+[2025-08-13 05:57:42 root] (train_utils.py 153): INFO layer 19 lwc lac iter 14, lr 0.00000500  time 8.162009s, mse: 0.10258244
+[2025-08-13 05:57:42 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:57:42 root] (train_utils.py 90): INFO ========= Layer 20 =========
+[2025-08-13 05:57:58 root] (train_utils.py 153): INFO layer 20 lwc lac iter 0, lr 0.00494542  time 9.094508s, mse: 0.37126970
+[2025-08-13 05:58:06 root] (train_utils.py 153): INFO layer 20 lwc lac iter 1, lr 0.00478408  time 8.211851s, mse: 0.18963285
+[2025-08-13 05:58:14 root] (train_utils.py 153): INFO layer 20 lwc lac iter 2, lr 0.00452302  time 8.168318s, mse: 0.13925302
+[2025-08-13 05:58:22 root] (train_utils.py 153): INFO layer 20 lwc lac iter 3, lr 0.00417365  time 8.156439s, mse: 0.13085623
+[2025-08-13 05:58:31 root] (train_utils.py 153): INFO layer 20 lwc lac iter 4, lr 0.00375125  time 8.175017s, mse: 0.12810729
+[2025-08-13 05:58:39 root] (train_utils.py 153): INFO layer 20 lwc lac iter 5, lr 0.00327427  time 8.215893s, mse: 0.12649214
+[2025-08-13 05:58:47 root] (train_utils.py 153): INFO layer 20 lwc lac iter 6, lr 0.00276356  time 8.161096s, mse: 0.12547815
+[2025-08-13 05:58:55 root] (train_utils.py 153): INFO layer 20 lwc lac iter 7, lr 0.00224144  time 8.181124s, mse: 0.12468132
+[2025-08-13 05:59:03 root] (train_utils.py 153): INFO layer 20 lwc lac iter 8, lr 0.00173073  time 8.246396s, mse: 0.12408298
+[2025-08-13 05:59:12 root] (train_utils.py 153): INFO layer 20 lwc lac iter 9, lr 0.00125375  time 8.188622s, mse: 0.12363457
+[2025-08-13 05:59:20 root] (train_utils.py 153): INFO layer 20 lwc lac iter 10, lr 0.00083135  time 8.197145s, mse: 0.12326027
+[2025-08-13 05:59:28 root] (train_utils.py 153): INFO layer 20 lwc lac iter 11, lr 0.00048198  time 8.221028s, mse: 0.12297704
+[2025-08-13 05:59:36 root] (train_utils.py 153): INFO layer 20 lwc lac iter 12, lr 0.00022092  time 8.151407s, mse: 0.12259454
+[2025-08-13 05:59:44 root] (train_utils.py 153): INFO layer 20 lwc lac iter 13, lr 0.00005958  time 8.174626s, mse: 0.12248687
+[2025-08-13 05:59:53 root] (train_utils.py 153): INFO layer 20 lwc lac iter 14, lr 0.00000500  time 8.207129s, mse: 0.12239119
+[2025-08-13 05:59:54 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 05:59:54 root] (train_utils.py 90): INFO ========= Layer 21 =========
+[2025-08-13 06:00:09 root] (train_utils.py 153): INFO layer 21 lwc lac iter 0, lr 0.00494542  time 9.086880s, mse: 0.37102753
+[2025-08-13 06:00:17 root] (train_utils.py 153): INFO layer 21 lwc lac iter 1, lr 0.00478408  time 8.193995s, mse: 0.19307962
+[2025-08-13 06:00:25 root] (train_utils.py 153): INFO layer 21 lwc lac iter 2, lr 0.00452302  time 8.214295s, mse: 0.14227855
+[2025-08-13 06:00:34 root] (train_utils.py 153): INFO layer 21 lwc lac iter 3, lr 0.00417365  time 8.198276s, mse: 0.13380578
+[2025-08-13 06:00:42 root] (train_utils.py 153): INFO layer 21 lwc lac iter 4, lr 0.00375125  time 8.188133s, mse: 0.13139215
+[2025-08-13 06:00:50 root] (train_utils.py 153): INFO layer 21 lwc lac iter 5, lr 0.00327427  time 8.187906s, mse: 0.12994061
+[2025-08-13 06:00:58 root] (train_utils.py 153): INFO layer 21 lwc lac iter 6, lr 0.00276356  time 8.194791s, mse: 0.12890811
+[2025-08-13 06:01:06 root] (train_utils.py 153): INFO layer 21 lwc lac iter 7, lr 0.00224144  time 8.179427s, mse: 0.12845610
+[2025-08-13 06:01:15 root] (train_utils.py 153): INFO layer 21 lwc lac iter 8, lr 0.00173073  time 8.196418s, mse: 0.12781557
+[2025-08-13 06:01:23 root] (train_utils.py 153): INFO layer 21 lwc lac iter 9, lr 0.00125375  time 8.201064s, mse: 0.12714718
+[2025-08-13 06:01:31 root] (train_utils.py 153): INFO layer 21 lwc lac iter 10, lr 0.00083135  time 8.239554s, mse: 0.12677565
+[2025-08-13 06:01:39 root] (train_utils.py 153): INFO layer 21 lwc lac iter 11, lr 0.00048198  time 8.158650s, mse: 0.12655093
+[2025-08-13 06:01:47 root] (train_utils.py 153): INFO layer 21 lwc lac iter 12, lr 0.00022092  time 8.244831s, mse: 0.12632133
+[2025-08-13 06:01:56 root] (train_utils.py 153): INFO layer 21 lwc lac iter 13, lr 0.00005958  time 8.234925s, mse: 0.12617239
+[2025-08-13 06:02:04 root] (train_utils.py 153): INFO layer 21 lwc lac iter 14, lr 0.00000500  time 8.192024s, mse: 0.12607449
+[2025-08-13 06:02:05 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:02:05 root] (train_utils.py 90): INFO ========= Layer 22 =========
+[2025-08-13 06:02:20 root] (train_utils.py 153): INFO layer 22 lwc lac iter 0, lr 0.00494542  time 9.082644s, mse: 0.39702973
+[2025-08-13 06:02:28 root] (train_utils.py 153): INFO layer 22 lwc lac iter 1, lr 0.00478408  time 8.238316s, mse: 0.22878924
+[2025-08-13 06:02:37 root] (train_utils.py 153): INFO layer 22 lwc lac iter 2, lr 0.00452302  time 8.231825s, mse: 0.17084266
+[2025-08-13 06:02:45 root] (train_utils.py 153): INFO layer 22 lwc lac iter 3, lr 0.00417365  time 8.209466s, mse: 0.16277432
+[2025-08-13 06:02:53 root] (train_utils.py 153): INFO layer 22 lwc lac iter 4, lr 0.00375125  time 8.174351s, mse: 0.16041413
+[2025-08-13 06:03:01 root] (train_utils.py 153): INFO layer 22 lwc lac iter 5, lr 0.00327427  time 8.226013s, mse: 0.15895531
+[2025-08-13 06:03:09 root] (train_utils.py 153): INFO layer 22 lwc lac iter 6, lr 0.00276356  time 8.211407s, mse: 0.15780625
+[2025-08-13 06:03:18 root] (train_utils.py 153): INFO layer 22 lwc lac iter 7, lr 0.00224144  time 8.218245s, mse: 0.15700729
+[2025-08-13 06:03:26 root] (train_utils.py 153): INFO layer 22 lwc lac iter 8, lr 0.00173073  time 8.220847s, mse: 0.15623868
+[2025-08-13 06:03:34 root] (train_utils.py 153): INFO layer 22 lwc lac iter 9, lr 0.00125375  time 8.170501s, mse: 0.15556599
+[2025-08-13 06:03:42 root] (train_utils.py 153): INFO layer 22 lwc lac iter 10, lr 0.00083135  time 8.229033s, mse: 0.15499505
+[2025-08-13 06:03:50 root] (train_utils.py 153): INFO layer 22 lwc lac iter 11, lr 0.00048198  time 8.157992s, mse: 0.15471515
+[2025-08-13 06:03:59 root] (train_utils.py 153): INFO layer 22 lwc lac iter 12, lr 0.00022092  time 8.258118s, mse: 0.15436620
+[2025-08-13 06:04:07 root] (train_utils.py 153): INFO layer 22 lwc lac iter 13, lr 0.00005958  time 8.139081s, mse: 0.15414956
+[2025-08-13 06:04:15 root] (train_utils.py 153): INFO layer 22 lwc lac iter 14, lr 0.00000500  time 8.157655s, mse: 0.15409939
+[2025-08-13 06:04:16 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:04:16 root] (train_utils.py 90): INFO ========= Layer 23 =========
+[2025-08-13 06:04:32 root] (train_utils.py 153): INFO layer 23 lwc lac iter 0, lr 0.00494542  time 9.011955s, mse: 0.42763445
+[2025-08-13 06:04:40 root] (train_utils.py 153): INFO layer 23 lwc lac iter 1, lr 0.00478408  time 8.233289s, mse: 0.24256073
+[2025-08-13 06:04:49 root] (train_utils.py 153): INFO layer 23 lwc lac iter 2, lr 0.00452302  time 8.161347s, mse: 0.17964122
+[2025-08-13 06:04:57 root] (train_utils.py 153): INFO layer 23 lwc lac iter 3, lr 0.00417365  time 8.176601s, mse: 0.17121923
+[2025-08-13 06:05:05 root] (train_utils.py 153): INFO layer 23 lwc lac iter 4, lr 0.00375125  time 8.165177s, mse: 0.16848716
+[2025-08-13 06:05:13 root] (train_utils.py 153): INFO layer 23 lwc lac iter 5, lr 0.00327427  time 8.167250s, mse: 0.16699679
+[2025-08-13 06:05:21 root] (train_utils.py 153): INFO layer 23 lwc lac iter 6, lr 0.00276356  time 8.173938s, mse: 0.16606265
+[2025-08-13 06:05:29 root] (train_utils.py 153): INFO layer 23 lwc lac iter 7, lr 0.00224144  time 8.113434s, mse: 0.16534477
+[2025-08-13 06:05:38 root] (train_utils.py 153): INFO layer 23 lwc lac iter 8, lr 0.00173073  time 8.196302s, mse: 0.16461040
+[2025-08-13 06:05:46 root] (train_utils.py 153): INFO layer 23 lwc lac iter 9, lr 0.00125375  time 8.138400s, mse: 0.16404194
+[2025-08-13 06:05:54 root] (train_utils.py 153): INFO layer 23 lwc lac iter 10, lr 0.00083135  time 8.203131s, mse: 0.16362520
+[2025-08-13 06:06:02 root] (train_utils.py 153): INFO layer 23 lwc lac iter 11, lr 0.00048198  time 8.183703s, mse: 0.16329668
+[2025-08-13 06:06:10 root] (train_utils.py 153): INFO layer 23 lwc lac iter 12, lr 0.00022092  time 8.208846s, mse: 0.16299997
+[2025-08-13 06:06:19 root] (train_utils.py 153): INFO layer 23 lwc lac iter 13, lr 0.00005958  time 8.178409s, mse: 0.16287667
+[2025-08-13 06:06:27 root] (train_utils.py 153): INFO layer 23 lwc lac iter 14, lr 0.00000500  time 8.188967s, mse: 0.16275500
+[2025-08-13 06:06:28 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:06:28 root] (train_utils.py 90): INFO ========= Layer 24 =========
+[2025-08-13 06:06:43 root] (train_utils.py 153): INFO layer 24 lwc lac iter 0, lr 0.00494542  time 9.164005s, mse: 0.51229852
+[2025-08-13 06:06:51 root] (train_utils.py 153): INFO layer 24 lwc lac iter 1, lr 0.00478408  time 8.166762s, mse: 0.27190414
+[2025-08-13 06:07:00 root] (train_utils.py 153): INFO layer 24 lwc lac iter 2, lr 0.00452302  time 8.178675s, mse: 0.20104668
+[2025-08-13 06:07:08 root] (train_utils.py 153): INFO layer 24 lwc lac iter 3, lr 0.00417365  time 8.206876s, mse: 0.18940501
+[2025-08-13 06:07:16 root] (train_utils.py 153): INFO layer 24 lwc lac iter 4, lr 0.00375125  time 8.147702s, mse: 0.18568401
+[2025-08-13 06:07:24 root] (train_utils.py 153): INFO layer 24 lwc lac iter 5, lr 0.00327427  time 8.170667s, mse: 0.18364371
+[2025-08-13 06:07:32 root] (train_utils.py 153): INFO layer 24 lwc lac iter 6, lr 0.00276356  time 8.166640s, mse: 0.18229833
+[2025-08-13 06:07:41 root] (train_utils.py 153): INFO layer 24 lwc lac iter 7, lr 0.00224144  time 8.234106s, mse: 0.18116966
+[2025-08-13 06:07:49 root] (train_utils.py 153): INFO layer 24 lwc lac iter 8, lr 0.00173073  time 8.187426s, mse: 0.18022363
+[2025-08-13 06:07:57 root] (train_utils.py 153): INFO layer 24 lwc lac iter 9, lr 0.00125375  time 8.170534s, mse: 0.17966101
+[2025-08-13 06:08:05 root] (train_utils.py 153): INFO layer 24 lwc lac iter 10, lr 0.00083135  time 8.170877s, mse: 0.17908742
+[2025-08-13 06:08:13 root] (train_utils.py 153): INFO layer 24 lwc lac iter 11, lr 0.00048198  time 8.188442s, mse: 0.17857252
+[2025-08-13 06:08:21 root] (train_utils.py 153): INFO layer 24 lwc lac iter 12, lr 0.00022092  time 8.187900s, mse: 0.17815712
+[2025-08-13 06:08:30 root] (train_utils.py 153): INFO layer 24 lwc lac iter 13, lr 0.00005958  time 8.150042s, mse: 0.17786974
+[2025-08-13 06:08:38 root] (train_utils.py 153): INFO layer 24 lwc lac iter 14, lr 0.00000500  time 8.201051s, mse: 0.17779171
+[2025-08-13 06:08:39 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:08:39 root] (train_utils.py 90): INFO ========= Layer 25 =========
+[2025-08-13 06:08:54 root] (train_utils.py 153): INFO layer 25 lwc lac iter 0, lr 0.00494542  time 9.010365s, mse: 0.63119757
+[2025-08-13 06:09:02 root] (train_utils.py 153): INFO layer 25 lwc lac iter 1, lr 0.00478408  time 8.185686s, mse: 0.31349844
+[2025-08-13 06:09:10 root] (train_utils.py 153): INFO layer 25 lwc lac iter 2, lr 0.00452302  time 8.166236s, mse: 0.22400881
+[2025-08-13 06:09:19 root] (train_utils.py 153): INFO layer 25 lwc lac iter 3, lr 0.00417365  time 8.168072s, mse: 0.20898806
+[2025-08-13 06:09:27 root] (train_utils.py 153): INFO layer 25 lwc lac iter 4, lr 0.00375125  time 8.211445s, mse: 0.20454426
+[2025-08-13 06:09:35 root] (train_utils.py 153): INFO layer 25 lwc lac iter 5, lr 0.00327427  time 8.196344s, mse: 0.20208433
+[2025-08-13 06:09:43 root] (train_utils.py 153): INFO layer 25 lwc lac iter 6, lr 0.00276356  time 8.205958s, mse: 0.20072226
+[2025-08-13 06:09:51 root] (train_utils.py 153): INFO layer 25 lwc lac iter 7, lr 0.00224144  time 8.195573s, mse: 0.19966920
+[2025-08-13 06:10:00 root] (train_utils.py 153): INFO layer 25 lwc lac iter 8, lr 0.00173073  time 8.179509s, mse: 0.19810067
+[2025-08-13 06:10:08 root] (train_utils.py 153): INFO layer 25 lwc lac iter 9, lr 0.00125375  time 8.178117s, mse: 0.19701417
+[2025-08-13 06:10:16 root] (train_utils.py 153): INFO layer 25 lwc lac iter 10, lr 0.00083135  time 8.207127s, mse: 0.19625156
+[2025-08-13 06:10:24 root] (train_utils.py 153): INFO layer 25 lwc lac iter 11, lr 0.00048198  time 8.166107s, mse: 0.19573446
+[2025-08-13 06:10:32 root] (train_utils.py 153): INFO layer 25 lwc lac iter 12, lr 0.00022092  time 8.226290s, mse: 0.19510025
+[2025-08-13 06:10:41 root] (train_utils.py 153): INFO layer 25 lwc lac iter 13, lr 0.00005958  time 8.185451s, mse: 0.19466770
+[2025-08-13 06:10:49 root] (train_utils.py 153): INFO layer 25 lwc lac iter 14, lr 0.00000500  time 8.175283s, mse: 0.19444646
+[2025-08-13 06:10:50 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:10:51 root] (train_utils.py 90): INFO ========= Layer 26 =========
+[2025-08-13 06:11:06 root] (train_utils.py 153): INFO layer 26 lwc lac iter 0, lr 0.00494542  time 9.085314s, mse: 0.62063223
+[2025-08-13 06:11:14 root] (train_utils.py 153): INFO layer 26 lwc lac iter 1, lr 0.00478408  time 8.212924s, mse: 0.33742291
+[2025-08-13 06:11:22 root] (train_utils.py 153): INFO layer 26 lwc lac iter 2, lr 0.00452302  time 8.181951s, mse: 0.24837576
+[2025-08-13 06:11:31 root] (train_utils.py 153): INFO layer 26 lwc lac iter 3, lr 0.00417365  time 8.213979s, mse: 0.23386294
+[2025-08-13 06:11:39 root] (train_utils.py 153): INFO layer 26 lwc lac iter 4, lr 0.00375125  time 8.201472s, mse: 0.22931282
+[2025-08-13 06:11:47 root] (train_utils.py 153): INFO layer 26 lwc lac iter 5, lr 0.00327427  time 8.179891s, mse: 0.22651260
+[2025-08-13 06:11:55 root] (train_utils.py 153): INFO layer 26 lwc lac iter 6, lr 0.00276356  time 8.172163s, mse: 0.22484149
+[2025-08-13 06:12:03 root] (train_utils.py 153): INFO layer 26 lwc lac iter 7, lr 0.00224144  time 8.218764s, mse: 0.22346199
+[2025-08-13 06:12:12 root] (train_utils.py 153): INFO layer 26 lwc lac iter 8, lr 0.00173073  time 8.160376s, mse: 0.22228450
+[2025-08-13 06:12:20 root] (train_utils.py 153): INFO layer 26 lwc lac iter 9, lr 0.00125375  time 8.207034s, mse: 0.22171986
+[2025-08-13 06:12:28 root] (train_utils.py 153): INFO layer 26 lwc lac iter 10, lr 0.00083135  time 8.162669s, mse: 0.22094567
+[2025-08-13 06:12:36 root] (train_utils.py 153): INFO layer 26 lwc lac iter 11, lr 0.00048198  time 8.175242s, mse: 0.22017600
+[2025-08-13 06:12:44 root] (train_utils.py 153): INFO layer 26 lwc lac iter 12, lr 0.00022092  time 8.183787s, mse: 0.21938771
+[2025-08-13 06:12:52 root] (train_utils.py 153): INFO layer 26 lwc lac iter 13, lr 0.00005958  time 8.186053s, mse: 0.21903615
+[2025-08-13 06:13:01 root] (train_utils.py 153): INFO layer 26 lwc lac iter 14, lr 0.00000500  time 8.231793s, mse: 0.21886067
+[2025-08-13 06:13:03 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:13:03 root] (train_utils.py 90): INFO ========= Layer 27 =========
+[2025-08-13 06:13:18 root] (train_utils.py 153): INFO layer 27 lwc lac iter 0, lr 0.00494542  time 9.063447s, mse: 0.62044066
+[2025-08-13 06:13:27 root] (train_utils.py 153): INFO layer 27 lwc lac iter 1, lr 0.00478408  time 8.135409s, mse: 0.36466959
+[2025-08-13 06:13:35 root] (train_utils.py 153): INFO layer 27 lwc lac iter 2, lr 0.00452302  time 8.165679s, mse: 0.26995507
+[2025-08-13 06:13:43 root] (train_utils.py 153): INFO layer 27 lwc lac iter 3, lr 0.00417365  time 8.182217s, mse: 0.25729987
+[2025-08-13 06:13:51 root] (train_utils.py 153): INFO layer 27 lwc lac iter 4, lr 0.00375125  time 8.174921s, mse: 0.25343680
+[2025-08-13 06:13:59 root] (train_utils.py 153): INFO layer 27 lwc lac iter 5, lr 0.00327427  time 8.179821s, mse: 0.25141764
+[2025-08-13 06:14:07 root] (train_utils.py 153): INFO layer 27 lwc lac iter 6, lr 0.00276356  time 8.251997s, mse: 0.24965495
+[2025-08-13 06:14:16 root] (train_utils.py 153): INFO layer 27 lwc lac iter 7, lr 0.00224144  time 8.184760s, mse: 0.24833956
+[2025-08-13 06:14:24 root] (train_utils.py 153): INFO layer 27 lwc lac iter 8, lr 0.00173073  time 8.190305s, mse: 0.24720261
+[2025-08-13 06:14:32 root] (train_utils.py 153): INFO layer 27 lwc lac iter 9, lr 0.00125375  time 8.218609s, mse: 0.24625796
+[2025-08-13 06:14:40 root] (train_utils.py 153): INFO layer 27 lwc lac iter 10, lr 0.00083135  time 8.149357s, mse: 0.24546827
+[2025-08-13 06:14:48 root] (train_utils.py 153): INFO layer 27 lwc lac iter 11, lr 0.00048198  time 8.181448s, mse: 0.24468413
+[2025-08-13 06:14:57 root] (train_utils.py 153): INFO layer 27 lwc lac iter 12, lr 0.00022092  time 8.209270s, mse: 0.24420577
+[2025-08-13 06:15:05 root] (train_utils.py 153): INFO layer 27 lwc lac iter 13, lr 0.00005958  time 8.188758s, mse: 0.24384646
+[2025-08-13 06:15:13 root] (train_utils.py 153): INFO layer 27 lwc lac iter 14, lr 0.00000500  time 8.230302s, mse: 0.24373788
+[2025-08-13 06:15:14 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:15:14 root] (train_utils.py 90): INFO ========= Layer 28 =========
+[2025-08-13 06:15:30 root] (train_utils.py 153): INFO layer 28 lwc lac iter 0, lr 0.00494542  time 9.153081s, mse: 0.76965004
+[2025-08-13 06:15:38 root] (train_utils.py 153): INFO layer 28 lwc lac iter 1, lr 0.00478408  time 8.177422s, mse: 0.44590351
+[2025-08-13 06:15:46 root] (train_utils.py 153): INFO layer 28 lwc lac iter 2, lr 0.00452302  time 8.217991s, mse: 0.32933697
+[2025-08-13 06:15:54 root] (train_utils.py 153): INFO layer 28 lwc lac iter 3, lr 0.00417365  time 8.161428s, mse: 0.31272349
+[2025-08-13 06:16:02 root] (train_utils.py 153): INFO layer 28 lwc lac iter 4, lr 0.00375125  time 8.197389s, mse: 0.30802101
+[2025-08-13 06:16:11 root] (train_utils.py 153): INFO layer 28 lwc lac iter 5, lr 0.00327427  time 8.163333s, mse: 0.30453682
+[2025-08-13 06:16:19 root] (train_utils.py 153): INFO layer 28 lwc lac iter 6, lr 0.00276356  time 8.185553s, mse: 0.30223855
+[2025-08-13 06:16:27 root] (train_utils.py 153): INFO layer 28 lwc lac iter 7, lr 0.00224144  time 8.165956s, mse: 0.30020928
+[2025-08-13 06:16:35 root] (train_utils.py 153): INFO layer 28 lwc lac iter 8, lr 0.00173073  time 8.194578s, mse: 0.29859811
+[2025-08-13 06:16:43 root] (train_utils.py 153): INFO layer 28 lwc lac iter 9, lr 0.00125375  time 8.194523s, mse: 0.29725388
+[2025-08-13 06:16:52 root] (train_utils.py 153): INFO layer 28 lwc lac iter 10, lr 0.00083135  time 8.190498s, mse: 0.29629630
+[2025-08-13 06:17:00 root] (train_utils.py 153): INFO layer 28 lwc lac iter 11, lr 0.00048198  time 8.186898s, mse: 0.29505900
+[2025-08-13 06:17:08 root] (train_utils.py 153): INFO layer 28 lwc lac iter 12, lr 0.00022092  time 8.215228s, mse: 0.29441556
+[2025-08-13 06:17:16 root] (train_utils.py 153): INFO layer 28 lwc lac iter 13, lr 0.00005958  time 8.215700s, mse: 0.29370070
+[2025-08-13 06:17:24 root] (train_utils.py 153): INFO layer 28 lwc lac iter 14, lr 0.00000500  time 8.236741s, mse: 0.29344493
+[2025-08-13 06:17:25 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:17:26 root] (train_utils.py 90): INFO ========= Layer 29 =========
+[2025-08-13 06:17:41 root] (train_utils.py 153): INFO layer 29 lwc lac iter 0, lr 0.00494542  time 9.086436s, mse: 0.84288251
+[2025-08-13 06:17:49 root] (train_utils.py 153): INFO layer 29 lwc lac iter 1, lr 0.00478408  time 8.183609s, mse: 0.49938619
+[2025-08-13 06:17:57 root] (train_utils.py 153): INFO layer 29 lwc lac iter 2, lr 0.00452302  time 8.184780s, mse: 0.37206322
+[2025-08-13 06:18:06 root] (train_utils.py 153): INFO layer 29 lwc lac iter 3, lr 0.00417365  time 8.176615s, mse: 0.35498774
+[2025-08-13 06:18:14 root] (train_utils.py 153): INFO layer 29 lwc lac iter 4, lr 0.00375125  time 8.159779s, mse: 0.34982911
+[2025-08-13 06:18:22 root] (train_utils.py 153): INFO layer 29 lwc lac iter 5, lr 0.00327427  time 8.174125s, mse: 0.34670034
+[2025-08-13 06:18:30 root] (train_utils.py 153): INFO layer 29 lwc lac iter 6, lr 0.00276356  time 8.195030s, mse: 0.34392536
+[2025-08-13 06:18:38 root] (train_utils.py 153): INFO layer 29 lwc lac iter 7, lr 0.00224144  time 8.198270s, mse: 0.34197378
+[2025-08-13 06:18:46 root] (train_utils.py 153): INFO layer 29 lwc lac iter 8, lr 0.00173073  time 8.189137s, mse: 0.34015751
+[2025-08-13 06:18:55 root] (train_utils.py 153): INFO layer 29 lwc lac iter 9, lr 0.00125375  time 8.207749s, mse: 0.33850533
+[2025-08-13 06:19:03 root] (train_utils.py 153): INFO layer 29 lwc lac iter 10, lr 0.00083135  time 8.193667s, mse: 0.33656305
+[2025-08-13 06:19:11 root] (train_utils.py 153): INFO layer 29 lwc lac iter 11, lr 0.00048198  time 8.184243s, mse: 0.33520451
+[2025-08-13 06:19:19 root] (train_utils.py 153): INFO layer 29 lwc lac iter 12, lr 0.00022092  time 8.173367s, mse: 0.33434573
+[2025-08-13 06:19:27 root] (train_utils.py 153): INFO layer 29 lwc lac iter 13, lr 0.00005958  time 8.223611s, mse: 0.33302417
+[2025-08-13 06:19:36 root] (train_utils.py 153): INFO layer 29 lwc lac iter 14, lr 0.00000500  time 8.245889s, mse: 0.33264664
+[2025-08-13 06:19:37 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:19:37 root] (train_utils.py 90): INFO ========= Layer 30 =========
+[2025-08-13 06:19:53 root] (train_utils.py 153): INFO layer 30 lwc lac iter 0, lr 0.00494542  time 9.104028s, mse: 1.92538893
+[2025-08-13 06:20:01 root] (train_utils.py 153): INFO layer 30 lwc lac iter 1, lr 0.00478408  time 8.197341s, mse: 0.72363561
+[2025-08-13 06:20:09 root] (train_utils.py 153): INFO layer 30 lwc lac iter 2, lr 0.00452302  time 8.252344s, mse: 0.54608339
+[2025-08-13 06:20:17 root] (train_utils.py 153): INFO layer 30 lwc lac iter 3, lr 0.00417365  time 8.187599s, mse: 0.49273747
+[2025-08-13 06:20:25 root] (train_utils.py 153): INFO layer 30 lwc lac iter 4, lr 0.00375125  time 8.201681s, mse: 0.48405191
+[2025-08-13 06:20:34 root] (train_utils.py 153): INFO layer 30 lwc lac iter 5, lr 0.00327427  time 8.204649s, mse: 0.47680718
+[2025-08-13 06:20:42 root] (train_utils.py 153): INFO layer 30 lwc lac iter 6, lr 0.00276356  time 8.154575s, mse: 0.50069499
+[2025-08-13 06:20:50 root] (train_utils.py 153): INFO layer 30 lwc lac iter 7, lr 0.00224144  time 8.197517s, mse: 0.50322270
+[2025-08-13 06:20:58 root] (train_utils.py 153): INFO layer 30 lwc lac iter 8, lr 0.00173073  time 8.178848s, mse: 0.47969735
+[2025-08-13 06:21:06 root] (train_utils.py 153): INFO layer 30 lwc lac iter 9, lr 0.00125375  time 8.175960s, mse: 0.46414012
+[2025-08-13 06:21:15 root] (train_utils.py 153): INFO layer 30 lwc lac iter 10, lr 0.00083135  time 8.172026s, mse: 0.46014726
+[2025-08-13 06:21:23 root] (train_utils.py 153): INFO layer 30 lwc lac iter 11, lr 0.00048198  time 8.213683s, mse: 0.45762849
+[2025-08-13 06:21:31 root] (train_utils.py 153): INFO layer 30 lwc lac iter 12, lr 0.00022092  time 8.168393s, mse: 0.45796159
+[2025-08-13 06:21:39 root] (train_utils.py 153): INFO layer 30 lwc lac iter 13, lr 0.00005958  time 8.241802s, mse: 0.45485917
+[2025-08-13 06:21:47 root] (train_utils.py 153): INFO layer 30 lwc lac iter 14, lr 0.00000500  time 8.187324s, mse: 0.45347837
+[2025-08-13 06:21:48 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:21:48 root] (train_utils.py 90): INFO ========= Layer 31 =========
+[2025-08-13 06:22:04 root] (train_utils.py 153): INFO layer 31 lwc lac iter 0, lr 0.00494542  time 9.110851s, mse: 4.29255867
+[2025-08-13 06:22:12 root] (train_utils.py 153): INFO layer 31 lwc lac iter 1, lr 0.00478408  time 8.157756s, mse: 1.58332813
+[2025-08-13 06:22:20 root] (train_utils.py 153): INFO layer 31 lwc lac iter 2, lr 0.00452302  time 8.179390s, mse: 1.18204153
+[2025-08-13 06:22:28 root] (train_utils.py 153): INFO layer 31 lwc lac iter 3, lr 0.00417365  time 8.174427s, mse: 1.10690773
+[2025-08-13 06:22:37 root] (train_utils.py 153): INFO layer 31 lwc lac iter 4, lr 0.00375125  time 8.165482s, mse: 1.09728122
+[2025-08-13 06:22:45 root] (train_utils.py 153): INFO layer 31 lwc lac iter 5, lr 0.00327427  time 8.205639s, mse: 1.06731617
+[2025-08-13 06:22:53 root] (train_utils.py 153): INFO layer 31 lwc lac iter 6, lr 0.00276356  time 8.175943s, mse: 1.04494858
+[2025-08-13 06:23:01 root] (train_utils.py 153): INFO layer 31 lwc lac iter 7, lr 0.00224144  time 8.204784s, mse: 1.03289890
+[2025-08-13 06:23:09 root] (train_utils.py 153): INFO layer 31 lwc lac iter 8, lr 0.00173073  time 8.206313s, mse: 1.01878059
+[2025-08-13 06:23:18 root] (train_utils.py 153): INFO layer 31 lwc lac iter 9, lr 0.00125375  time 8.175404s, mse: 1.00699818
+[2025-08-13 06:23:26 root] (train_utils.py 153): INFO layer 31 lwc lac iter 10, lr 0.00083135  time 8.187446s, mse: 0.99800426
+[2025-08-13 06:23:34 root] (train_utils.py 153): INFO layer 31 lwc lac iter 11, lr 0.00048198  time 8.165637s, mse: 0.98924404
+[2025-08-13 06:23:42 root] (train_utils.py 153): INFO layer 31 lwc lac iter 12, lr 0.00022092  time 8.170117s, mse: 0.98116726
+[2025-08-13 06:23:50 root] (train_utils.py 153): INFO layer 31 lwc lac iter 13, lr 0.00005958  time 8.174350s, mse: 0.97632974
+[2025-08-13 06:23:58 root] (train_utils.py 153): INFO layer 31 lwc lac iter 14, lr 0.00000500  time 8.157657s, mse: 0.97295630
+[2025-08-13 06:23:59 root] (train_utils.py 159): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_parameters.pth
+[2025-08-13 06:24:03 root] (flat_utils.py 78): INFO saved paramaters at ./outputs/Llama-2-7b-hf/w4a4/exp/flat_matrices.pth
+[2025-08-13 06:24:18 root] (main.py 40): INFO Finished reparameterize model.
+[2025-08-13 06:24:30 root] (utils.py 48): INFO GPU memory (from rtn_fwrd): 0.22 -> 0.20 GB (-0.02 GB)
+[2025-08-13 06:24:32 root] (main.py 57): INFO wikitext2
+[2025-08-13 06:25:55 root] (main.py 68): INFO 5.812551498413086
+[2025-08-13 06:25:55 root] (main.py 57): INFO c4
